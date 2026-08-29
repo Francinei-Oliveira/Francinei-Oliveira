@@ -64,12 +64,28 @@ Especialista em Ciência de Dados, Business Intelligence, ERP TOTVS Protheus e E
 
 ## 🚀 Projetos em Destaque
 
-- [Data Science Guide](https://github.com/Francinei-Oliveira/data-science-guide) — estudos e materiais de Ciência de Dados.
-- [Central de Serviços Solutec](https://github.com/Francinei-Oliveira/central-servicos-solutec) — hub de serviços e soluções digitais.
-- Projetos corporativos de CRM, automação, BI e ERP são mantidos em repositórios privados.
+<p align="center">
+  <a href="https://github.com/Francinei-Oliveira/data-science-guide">
+    <img width="48%" src="https://opengraph.githubassets.com/1/Francinei-Oliveira/data-science-guide" alt="Projeto Data Science Guide"/>
+  </a>
+  <a href="https://github.com/Francinei-Oliveira/central-servicos-solutec">
+    <img width="48%" src="https://opengraph.githubassets.com/1/Francinei-Oliveira/central-servicos-solutec" alt="Projeto Central de Serviços Solutec"/>
+  </a>
+</p>
 
 ---
 
-## 📫 Contato
+## 📊 Análise do GitHub
 
-Estou aberto a conexões e projetos nas áreas de dados, BI, Protheus e desenvolvimento de software.
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Francinei-Oliveira&theme=github_dark" alt="Resumo do perfil GitHub"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Francinei-Oliveira&theme=github_dark" alt="Repositórios por linguagem"/>
+</p>
+
+---
+
+## 📈 Gráfico de Contribuição
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/2563EB/Francinei-Oliveira" alt="Gráfico de contribuições do GitHub"/>
+</p>
