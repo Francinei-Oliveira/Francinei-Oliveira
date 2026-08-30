@@ -78,8 +78,8 @@ Especialista em Ciência de Dados, Business Intelligence, ERP TOTVS Protheus e E
 ## 📊 Análise do GitHub
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Francinei-Oliveira&theme=github_dark" alt="Resumo do perfil GitHub"/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Francinei-Oliveira&theme=github_dark" alt="Repositórios por linguagem"/>
+  <img width="49%" src="https://raw.githubusercontent.com/Francinei-Oliveira/Francinei-Oliveira/main/profile-summary-card-output/github_dark/0-profile-details.svg" alt="Resumo do perfil GitHub"/>
+  <img width="49%" src="https://raw.githubusercontent.com/Francinei-Oliveira/Francinei-Oliveira/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repositórios por linguagem"/>
 </p>
 
 ---
