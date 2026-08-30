@@ -21,5 +21,14 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           BRANCH_NAME: main
           UTC_OFFSET: -4
-          AUTO_PUSH: true
+          AUTO_PUSH: false
           THEME: github_dark
+      - name: Apply Python green
+        run: sed -i 's/#3572A5/#2EA043/g' profile-summary-card-output/github_dark/*.svg
+      - name: Publish generated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-summary-card-output/github_dark
+          git diff --cached --quiet || git commit -m "Generate profile summary cards"
+          git push
