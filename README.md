@@ -82,7 +82,7 @@ Especialista em Ciência de Dados, Business Intelligence, ERP TOTVS Protheus e E
 
 <p align="center">
   <img width="49%" src="https://raw.githubusercontent.com/Francinei-Oliveira/Francinei-Oliveira/main/profile-summary-card-output/github_dark/0-profile-details.svg?v=3db21ef" alt="Resumo do perfil GitHub"/>
-  <img width="49%" src="https://raw.githubusercontent.com/Francinei-Oliveira/Francinei-Oliveira/main/profile-summary-card-output/github_dark/1-repos-per-language.svg?v=7528d5fc5ef5" alt="Repositórios por linguagem"/>
+  <img width="49%" src="https://raw.githubusercontent.com/Francinei-Oliveira/Francinei-Oliveira/main/profile-summary-card-output/github_dark/languages-20261212.svg" alt="Repositórios por linguagem"/>
 </p>
 
 ### Tecnologias dos projetos atuais
