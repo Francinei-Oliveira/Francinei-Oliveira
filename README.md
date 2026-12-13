@@ -88,13 +88,3 @@ Especialista em Ciência de Dados, Business Intelligence, ERP TOTVS Protheus e E
 ### Tecnologias dos projetos atuais
 
 TypeScript · JavaScript · Go (Golang) · PHP · Dart · Flutter · Python · SQL · HTML · CSS
-
----
-
-## 📈 Gráfico de Contribuição
-
-<p align="center">
-  <img src="./assets/contributions/calendar-20261212.svg" alt="Gráfico de contribuições do GitHub"/>
-</p>
-
-[Ver atividade e contribuições no GitHub](https://github.com/Francinei-Oliveira#contribution-activity)
