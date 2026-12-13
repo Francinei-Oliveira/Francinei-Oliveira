@@ -68,11 +68,11 @@ Especialista em Ciência de Dados, Business Intelligence, ERP TOTVS Protheus e E
 
 ## 🚀 Projetos em Desenvolvimento
 
-| Projeto | Descrição | Tecnologias | Status |
-| --- | --- | --- | --- |
-| **CompraMix** | Marketplace multivendedores | Next.js, TypeScript, Tailwind CSS | Em desenvolvimento |
-| **OrdemFlex** | Micro SaaS de gestão empresarial | PHP, CodeIgniter 4, PostgreSQL | Em desenvolvimento |
-| **OrdemFlex Mobile** | Aplicativo multiplataforma de gestão | Flutter, Dart | Em desenvolvimento |
+<p align="center">
+  <img width="48%" src="./assets/projects/compramix-card.svg" alt="CompraMix"/>
+  <img width="48%" src="./assets/projects/ordemflex-card.svg" alt="OrdemFlex"/>
+  <img width="48%" src="./assets/projects/ordemflex-mobile-card.svg" alt="OrdemFlex Mobile"/>
+</p>
 
 > Projetos com código-fonte privado.
 
