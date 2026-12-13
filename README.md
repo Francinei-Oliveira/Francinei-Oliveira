@@ -62,16 +62,15 @@ Especialista em Ciência de Dados, Business Intelligence, ERP TOTVS Protheus e E
 
 ---
 
-## 🚀 Projetos em Destaque
+## 🚀 Projetos em Desenvolvimento
 
-<p align="center">
-  <a href="https://github.com/Francinei-Oliveira/data-science-guide">
-    <img width="48%" src="https://opengraph.githubassets.com/1/Francinei-Oliveira/data-science-guide" alt="Projeto Data Science Guide"/>
-  </a>
-  <a href="https://github.com/Francinei-Oliveira/central-servicos-solutec">
-    <img width="48%" src="https://opengraph.githubassets.com/1/Francinei-Oliveira/central-servicos-solutec" alt="Projeto Central de Serviços Solutec"/>
-  </a>
-</p>
+| Projeto | Descrição | Tecnologias | Status |
+| --- | --- | --- | --- |
+| **CompraMix** | Marketplace multivendedores | Next.js, TypeScript, Tailwind CSS | Em desenvolvimento |
+| **OrdemFlex** | Micro SaaS de gestão empresarial | PHP, CodeIgniter 4, PostgreSQL | Em desenvolvimento |
+| **OrdemFlex Mobile** | Aplicativo multiplataforma de gestão | Flutter, Dart | Em desenvolvimento |
+
+> Projetos com código-fonte privado.
 
 ---
 
