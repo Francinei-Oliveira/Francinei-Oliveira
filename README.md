@@ -57,6 +57,10 @@ Especialista em Ciência de Dados, Business Intelligence, ERP TOTVS Protheus e E
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
   <img src="https://img.shields.io/badge/TOTVS-Protheus-005CA9?style=for-the-badge" alt="TOTVS Protheus"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </p>
 
@@ -83,7 +87,7 @@ Especialista em Ciência de Dados, Business Intelligence, ERP TOTVS Protheus e E
 
 ### Tecnologias dos projetos atuais
 
-TypeScript · JavaScript · PHP · Dart · Python · SQL · HTML · CSS
+TypeScript · JavaScript · Go (Golang) · PHP · Dart · Flutter · Python · SQL · HTML · CSS
 
 ---
 
