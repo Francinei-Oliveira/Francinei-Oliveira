@@ -77,14 +77,21 @@ Especialista em Ciência de Dados, Business Intelligence, ERP TOTVS Protheus e E
 ## 📊 Análise do GitHub
 
 <p align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/Francinei-Oliveira/Francinei-Oliveira/main/profile-summary-card-output/github_dark/0-profile-details.svg?v=3db21ef" alt="Resumo do perfil GitHub"/>
-  <img width="49%" src="https://raw.githubusercontent.com/Francinei-Oliveira/Francinei-Oliveira/main/profile-summary-card-output/github_dark/1-repos-per-language.svg?v=3db21ef" alt="Repositórios por linguagem"/>
+  <img src="https://img.shields.io/badge/Repositórios-16-2563EB?style=for-the-badge&logo=github" alt="Total de repositórios"/>
+  <img src="https://img.shields.io/badge/Públicos-4-2563EB?style=for-the-badge" alt="Repositórios públicos"/>
+  <img src="https://img.shields.io/badge/Privados-12-475569?style=for-the-badge" alt="Repositórios privados"/>
 </p>
+
+*Dados consultados em 12/12/2026. Os totais representam um retrato desta data.*
+
+### Tecnologias dos projetos atuais
+
+TypeScript · JavaScript · PHP · Dart · Python · SQL
 
 ---
 
 ## 📈 Gráfico de Contribuição
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/2563EB/Francinei-Oliveira" alt="Gráfico de contribuições do GitHub"/>
-</p>
+Consulte o gráfico nativo de contribuições abaixo, atualizado pelo próprio GitHub.
+
+[Ver atividade e contribuições no GitHub](https://github.com/Francinei-Oliveira#contribution-activity)
