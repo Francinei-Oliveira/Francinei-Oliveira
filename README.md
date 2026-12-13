@@ -94,7 +94,7 @@ TypeScript · JavaScript · Go (Golang) · PHP · Dart · Flutter · Python · S
 ## 📈 Gráfico de Contribuição
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/2563EB/Francinei-Oliveira" alt="Gráfico de contribuições do GitHub"/>
+  <img src="./assets/contributions/calendar-20261212.svg" alt="Gráfico de contribuições do GitHub"/>
 </p>
 
 [Ver atividade e contribuições no GitHub](https://github.com/Francinei-Oliveira#contribution-activity)
