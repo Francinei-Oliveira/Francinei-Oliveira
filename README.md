@@ -93,6 +93,8 @@ TypeScript · JavaScript · Go (Golang) · PHP · Dart · Flutter · Python · S
 
 ## 📈 Gráfico de Contribuição
 
-Consulte o gráfico nativo de contribuições abaixo, atualizado pelo próprio GitHub.
+<p align="center">
+  <img src="https://ghchart.rshah.org/2563EB/Francinei-Oliveira" alt="Gráfico de contribuições do GitHub"/>
+</p>
 
 [Ver atividade e contribuições no GitHub](https://github.com/Francinei-Oliveira#contribution-activity)
