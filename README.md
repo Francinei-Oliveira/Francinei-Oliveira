@@ -65,17 +65,16 @@ Especialista em Ciência de Dados, Business Intelligence, ERP TOTVS Protheus e E
 </p>
 
 ---
-
 ## 🚀 Projetos em Desenvolvimento
 
 <p align="center">
   <img width="48%" src="./assets/projects/compramix-card.svg" alt="CompraMix"/>
   <img width="48%" src="./assets/projects/ordemflex-card.svg" alt="OrdemFlex"/>
   <img width="48%" src="./assets/projects/ordemflex-mobile-card.svg" alt="OrdemFlex Mobile"/>
+  <img width="48%" src="./assets/projects/artrin-protheus-card.svg" alt="ARTRIN Protheus Separação"/>
 </p>
 
 > Projetos com código-fonte privado.
-
 ---
 
 ## 📊 Análise do GitHub
