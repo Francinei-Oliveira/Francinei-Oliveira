@@ -61,7 +61,6 @@ Especialista em Ciência de Dados, Business Intelligence, ERP TOTVS Protheus e E
   <img src="https://img.shields.io/badge/TLPP-005CA9?style=for-the-badge" alt="TLPP"/>
   <img src="https://img.shields.io/badge/Golang-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Golang"/>
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </p>
 
@@ -88,4 +87,4 @@ Especialista em Ciência de Dados, Business Intelligence, ERP TOTVS Protheus e E
 
 ### Tecnologias dos projetos atuais
 
-TypeScript · JavaScript · Golang · ADVPL · TLPP · PHP · Flutter · Python · SQL · HTML · CSS
+TypeScript · JavaScript · Golang · ADVPL · TLPP · PHP · Python · SQL · HTML · CSS
