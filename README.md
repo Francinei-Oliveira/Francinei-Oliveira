@@ -85,7 +85,7 @@ Especialista em Ciência de Dados, Business Intelligence, ERP TOTVS Protheus e E
 </p>
 
 <p align="center">
-  <img width="98%" src="./profile-summary-card-output/github_dark/languages-highlight.svg" alt="Linguagens em destaque"/>
+  <img width="98%" src="./profile-summary-card-output/github_dark/languages-current.svg" alt="Linguagens em destaque"/>
 </p>
 
 
